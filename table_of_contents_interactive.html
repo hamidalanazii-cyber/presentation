@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول المحتويات التفاعلي - لائحة اللجان الوطنية والقطاعية</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 1280px;
+            height: 720px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 3px solid #e0e0e0;
+        }
+
+        .logo {
+            height: 80px;
+            width: auto;
+        }
+
+        .title {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: #2c5282;
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        .title-icon {
+            font-size: 2.5rem;
+            color: #38b2ac;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            flex: 1;
+            overflow-y: auto;
+        }
+
+        .section {
+            background: #f7fafc;
+            padding: 1.5rem;
+            border-radius: 15px;
+            border: 2px solid #e2e8f0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #38b2ac;
+        }
+
+        .section-icon {
+            background: #38b2ac;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .section-title {
+            color: #2c5282;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .item-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .item {
+            padding: 0.9rem 1.2rem;
+            margin-bottom: 0.8rem;
+            background: white;
+            border-radius: 10px;
+            border-right: 4px solid #cbd5e0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+            color: #4a5568;
+            font-size: 1rem;
+        }
+
+        .item::before {
+            content: '●';
+            color: #38b2ac;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .item:hover {
+            background: #e6fffa;
+            border-right-color: #38b2ac;
+            transform: translateX(-5px);
+            box-shadow: 0 4px 12px rgba(56, 178, 172, 0.2);
+            color: #2c5282;
+        }
+
+        .item:hover::before {
+            transform: scale(1.3);
+            text-shadow: 0 0 10px rgba(56, 178, 172, 0.5);
+        }
+
+        .item:active {
+            transform: translateX(-3px) scale(0.98);
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #2c5282;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .page-number {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .footer-text {
+            font-size: 1rem;
+        }
+
+        /* Scrollbar styling */
+        .content::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .content::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .content::-webkit-scrollbar-thumb {
+            background: #38b2ac;
+            border-radius: 10px;
+        }
+
+        .content::-webkit-scrollbar-thumb:hover {
+            background: #319795;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="title">
+                <span class="title-icon">📋</span>
+                <span>جدول المحتويات التفاعلي</span>
+            </div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Saudi_Arabia_COA_%28green%29.svg/1200px-Saudi_Arabia_COA_%28green%29.svg.png" alt="شعار اتحاد الغرف السعودية" class="logo">
+        </div>
+
+        <div class="content">
+            <!-- القسم الأول: المقدمة والتعريفات -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-icon">📄</div>
+                    <h2 class="section-title">المقدمة والتعريفات</h2>
+                </div>
+                <ul class="item-list">
+                    <li><a href="#3" class="item">المادة الأولى: التعريفات والمصطلحات</a></li>
+                </ul>
+            </div>
+
+            <!-- القسم الثاني: الفصل الأول - اللجان الوطنية -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-icon">🏛️</div>
+                    <h2 class="section-title">الفصل الأول: اللجان الوطنية</h2>
+                </div>
+                <ul class="item-list">
+                    <li><a href="#5" class="item">الرؤية، الرسالة، والأهداف (المواد 2-4)</a></li>
+                    <li><a href="#7" class="item">المرجعية وأنواع اللجان وتشكيلها (المواد 5-8)</a></li>
+                    <li><a href="#9" class="item">الدورة والاختصاصات والصلاحيات (المواد 9-10)</a></li>
+                    <li><a href="#11" class="item">اختصاصات الرؤساء والأمانة العامة (المواد 11-13)</a></li>
+                    <li><a href="#13" class="item">العضوية واللجان التنفيذية (المواد 14-20)</a></li>
+                    <li><a href="#17" class="item">الاجتماعات، الإفصاح، والمالية (المواد 21-30)</a></li>
+                </ul>
+            </div>
+
+            <!-- القسم الثالث: الفصل الثاني - اللجان القطاعية -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-icon">🏢</div>
+                    <h2 class="section-title">الفصل الثاني: اللجان القطاعية</h2>
+                </div>
+                <ul class="item-list">
+                    <li><a href="#22" class="item">الرؤية، الرسالة، والأهداف (المواد 31-33)</a></li>
+                    <li><a href="#24" class="item">المرجعية وآلية التشكيل والدورة (المواد 34-36)</a></li>
+                    <li><a href="#25" class="item">الاختصاصات والصلاحيات (المادة 37)</a></li>
+                    <li><a href="#26" class="item">شروط العضوية وانتخاب الرؤساء (المواد 38-39)</a></li>
+                    <li><a href="#26" class="item">معايير قياس الأداء (المادة 40)</a></li>
+                </ul>
+            </div>
+
+            <!-- القسم الرابع: أحكام ختامية -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-icon">✅</div>
+                    <h2 class="section-title">أحكام ختامية</h2>
+                </div>
+                <ul class="item-list">
+                    <li><a href="#27" class="item">سريان الأحكام واللائحة (المواد 41-42)</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <span class="page-number">2</span>
+            <span class="footer-text">اتحاد الغرف التجارية السعودية</span>
+        </div>
+    </div>
+
+    <script>
+        // إضافة تأثيرات صوتية بصرية عند النقر
+        document.querySelectorAll('.item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                // تأثير النقر البصري
+                this.style.transform = 'translateX(-3px) scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = 'translateX(-5px) scale(1)';
+                }, 100);
+
+                // رسالة تنبيه (يمكن إزالتها في الإنتاج)
+                console.log('انتقال إلى الشريحة:', this.getAttribute('href'));
+            });
+        });
+    </script>
+</body>
+</html>
